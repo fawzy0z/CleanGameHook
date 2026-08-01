@@ -1,5 +1,37 @@
+# CMake output
 build/
-*.log
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.VC.db
+*.opensdf
+*.sdf
+
+# Compiled output and intermediate files
+Debug/
+Release/
+x64/
+x86/
+*.dll
+*.exe
+*.lib
+*.exp
 *.obj
 *.pdb
 *.ilk
+*.idb
+*.tlog
+*.log
+
+# Runtime-generated files and local configuration
+*.dmp
+*.tmp
+ServerGameConfig.ini
